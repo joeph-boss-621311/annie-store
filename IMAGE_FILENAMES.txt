@@ -1,0 +1,131 @@
+IMAGE FILENAMES — Annie Super Store (Quick Rename List)
+================================================================================
+PREFIXES: G=Groceries, P=Protein, F=Frozen, H=Household
+Drop all 106 images into: assets/pics-vids/
+================================================================================
+
+
+GROCERIES & PROVISIONS
+--------------------------------------------------------------------------------
+ 1. glrice.jpg           ← Local Rice (5kg)
+ 2. gfrice.jpg           ← Foreign Parboiled Rice (5kg)
+ 3. gsemov.jpg           ← Golden Penny Semovita (2kg)
+ 4. gwheat.jpg           ← Honeywell Wheat Meal (2kg)
+ 5. ggarr.jpg            ← Garri (White, 4L)
+ 6. gvoil.jpg            ← Vegetable Oil (5L)
+ 7. gpoil.jpg            ← Palm Oil (2L)
+ 8. ggoil.jpg            ← Groundnut Oil (1L)
+ 9. gindom.jpg           ← Indomie Noodles (Carton)
+10. gspag.jpg            ← Spaghetti (Pack)
+11. gpeak.jpg            ← Peak Milk Powder (Tin)
+12. gmilo.jpg            ← Milo (500g Tin)
+13. gbour.jpg            ← Bournvita (500g)
+14. glipton.jpg          ← Lipton Tea (Pack of 50)
+15. gsuga.jpg            ← Sugar (1kg)
+16. gsalt.jpg            ← Salt (1kg)
+17. gmaggi.jpg           ← Maggi Cubes (Pack)
+18. gtpaste.jpg          ← Tomato Paste (Sachet x10)
+19. gcurr.jpg            ← Curry & Thyme Set
+20. gbrice.jpg           ← Basmati Rice (Indian, 5kg)
+21. ggaram.jpg           ← Garam Masala (Indian Spice)
+22. gbean.jpg            ← Beans (Brown, 4L)
+23. gcust.jpg            ← Custard (500g)
+24. gcorn.jpg            ← Cornflakes (500g)
+25. gtoma.jpg            ← Tin Tomatoes (Carton)
+
+FRESH PROTEIN
+--------------------------------------------------------------------------------
+ 1. pbeef.jpg            ← Fresh Beef (per kg)
+ 2. pgoat.jpg            ← Goat Meat (per kg)
+ 3. pchic.jpg            ← Chicken (Whole, Frozen)
+ 4. plaps.jpg            ← Chicken Laps (per kg)
+ 5. pturk.jpg            ← Turkey (per kg)
+ 6. pcleg.jpg            ← Cow Leg (per kg)
+ 7. pshak.jpg            ← Shaki (Tripe, per kg)
+ 8. pponm.jpg            ← Ponmo (Cow Skin)
+ 9. pcatfish.jpg         ← Fresh Catfish (per kg)
+10. ptitus.jpg           ← Titus Fish (Frozen, per kg)
+11. pcroak.jpg           ← Croaker Fish (per kg)
+12. pdfish.jpg           ← Dried Fish (Stockfish)
+13. pcray.jpg            ← Crayfish (Ground, 500g)
+14. psfish.jpg           ← Smoked Fish (per piece)
+15. ppraw.jpg            ← Prawns (Frozen, 500g)
+16. psnai.jpg            ← Snail (Cleaned, per piece)
+17. peggs.jpg            ← Eggs (Crate of 30)
+18. pgizz.jpg            ← Gizzard (per kg)
+19. psaus.jpg            ← Sausage (Pack)
+20. phdog.jpg            ← Hot Dogs (Pack)
+21. pctail.jpg           ← Cow Tail (per kg)
+22. ppork.jpg            ← Pork (per kg)
+23. pkote.jpg            ← Kote Fish (per kg)
+24. pperi.jpg            ← Periwinkle (Cleaned)
+25. plive.jpg            ← Liver (per kg)
+
+FROZEN FOODS
+--------------------------------------------------------------------------------
+ 1. fmveg.jpg            ← Mixed Vegetables (500g)
+ 2. fpeas.jpg            ← Green Peas (400g)
+ 3. fcorn.jpg            ← Sweet Corn (400g)
+ 4. ffries.jpg           ← French Fries (1kg)
+ 5. fnugget.jpg          ← Frozen Chicken Nuggets
+ 6. fspri.jpg            ← Spring Rolls (Pack)
+ 7. fsamo.jpg            ← Samosa (Pack)
+ 8. ffing.jpg            ← Fish Fingers (Pack)
+ 9. fshawa.jpg           ← Frozen Shawarma Bread
+10. ficec.jpg            ← Ice Cream (1L Tub)
+11. fyogh.jpg            ← Frozen Yoghurt (500ml)
+12. fpizz.jpg            ← Pizza (Frozen)
+13. fmpie.jpg            ← Meat Pie (Frozen Pack)
+14. fplant.jpg           ← Frozen Plantain (Cut)
+15. fmoi.jpg             ← Frozen Moi Moi (Pack)
+16. fsaus.jpg            ← Sausage Rolls (Pack)
+17. fdrum.jpg            ← Chicken Drumsticks (Frozen)
+18. fprawn.jpg           ← Frozen Prawns (Family Pack)
+19. fberry.jpg           ← Frozen Mixed Berries
+20. fspin.jpg            ← Frozen Spinach (Chopped)
+21. fokra.jpg            ← Frozen Okra (Cut)
+22. fwfish.jpg           ← Frozen Whole Fish
+23. fburg.jpg            ← Burger Patties (Pack)
+24. fpsheet.jpg          ← Frozen Pastry Sheets
+25. fegg.jpg             ← Frozen Garden Egg Sauce
+
+HOUSEHOLD & COSMETICS
+--------------------------------------------------------------------------------
+ 1. hdete.jpg            ← Detergent (Ariel, 1kg)
+ 2. hlsoap.jpg           ← Liquid Soap (1L)
+ 3. hbsoap.jpg           ← Bar Soap (Pack)
+ 4. hblea.jpg            ← Bleach (Hypo, 1L)
+ 5. htoil.jpg            ← Toilet Roll (Pack of 10)
+ 6. hfresh.jpg           ← Air Freshener (Spray)
+ 7. hdish.jpg            ← Dishwashing Liquid (750ml)
+ 8. hspon.jpg            ← Sponge & Scourer (Pack)
+ 9. hinsect.jpg          ← Insecticide (Raid)
+10. hmosq.jpg            ← Mosquito Coil (Pack)
+11. htooth.jpg           ← Toothpaste (Close-Up)
+12. hbrush.jpg           ← Toothbrush (Pack)
+13. hbath.jpg            ← Bath Soap (Lux/Dove)
+14. hlotion.jpg          ← Body Lotion (500ml)
+15. hbody.jpg            ← Body Spray (Deodorant)
+16. hdeo.jpg             ← Roll-On Deodorant
+17. hshamp.jpg           ← Shampoo (400ml)
+18. hhair.jpg            ← Hair Cream / Relaxer
+19. hpads.jpg            ← Sanitary Pads (Pack)
+20. hdiap.jpg            ← Baby Diapers (Pack)
+21. hwipes.jpg           ← Baby Wipes (Pack)
+22. htissue.jpg          ← Tissue Box
+23. hhwash.jpg           ← Hand Wash (Antibacterial)
+24. hpowder.jpg          ← Face Powder / Makeup
+25. hjelly.jpg           ← Petroleum Jelly (Vaseline)
+
+
+HOMEPAGE IMAGES
+--------------------------------------------------------------------------------
+hero-store.jpg            ← Hero background image
+aisle-groceries.jpg       ← Groceries aisle tile
+aisle-protein.jpg         ← Protein aisle tile
+aisle-frozen.jpg          ← Frozen aisle tile
+aisle-household.jpg       ← Household aisle tile
+annie-interior.jpg        ← Why Annie interior photo
+
+
+TOTAL: 106 images
